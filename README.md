@@ -7,3 +7,4 @@ Hands-on SOC investigations, KQL threat-hunting incident reports, and defanged I
 | # | Scenario | Platform | Key Skills | Score | Status | Write-Up |
 |---|---|---|---|---|---|---|
 | 01 | A Rap Beef | KC7 Cyber (Security Analyst I) | KQL, Passive DNS, Email Triage, Auth Logs | 950 pts | Completed | [View Report](./01-kc7-a-rap-beef/README.md) |
+| 02 | KQL 101 | KC7 Cyber (Security Analyst I) | KQL Fundamentals, Pivoting, `distinct`, Counting | 1645 pts (30/30) | Completed | [View Notes](./02-kc7-kql-101/README.md) |
