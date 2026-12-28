@@ -1,6 +1,6 @@
 # KC7 VirusTotal Fundamentals
 
-![VirusTotal Fundamentals Badge](virustotal-fundamentals-badge.png)
+![VirusTotal Fundamentals Badge](screenshots/virustotal-fundamentals-badge.png)
 
 **Module Details**
 - **Platform:** KC7 Cyber (Security Analyst I)
