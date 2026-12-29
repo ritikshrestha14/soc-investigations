@@ -10,3 +10,4 @@ Hands-on SOC investigations, KQL threat-hunting incident reports, and defanged I
 | 02 | KQL 101 | KC7 Cyber (Security Analyst I) | KQL Fundamentals, Pivoting, `distinct`, Counting | 1645 pts (30/30) | Completed | [View Notes](./02-kc7-kql-101/README.md) |
 | 03 | CloutHaus | KC7 Cyber (Security Analyst I) | KQL, BEC Triage, Passive DNS, Email Exfiltration | Completed | Completed | [View Report](./03-kc7-clouthaus/README.md) |
 | 04 | VirusTotal Fundamentals | KC7 Cyber (Security Analyst I) | Hash/Domain Triage, YARA Rules, Indicator Pivoting | 2620 pts (43/43) | Completed | [View Notes](./04-kc7-virustotal-fundamentals/README.md) |
+| 05 | A Scandal in Valdoria | KC7 Cyber (Security Analyst I) | KQL, `plink.exe` Tunneling, `.ps1` Persistence, `7z` Staging, `curl` Exfil | 2470 pts (80/80) | Completed | [View Report](./05-kc7-a-scandal-in-valdoria/README.md) |
