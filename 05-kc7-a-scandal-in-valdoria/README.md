@@ -47,4 +47,106 @@ Investigated a multi-host intrusion at **Valdorian Times** (`valdoriantimes[.]ne
 ### 10. Authentication Events — Employees Named Mary (70)[cite: 18]
 ![Mary Auth Events Count](screenshots/10-mary-auth-events-count.png)
 
-### 11. Editorial Intern — Ronnie McLovin (`romclovin`, `A37A-DESKTOP`)
+### 11. Editorial Intern — Ronnie McLovin (`romclovin`, `A37A-DESKTOP`)[cite: 29]
+![Editorial Intern Ronnie McLovin](screenshots/11-editorial-intern-ronnie-mclovin.png)
+
+### 12. Emails Received by Clark Kent (21)[cite: 30]
+![Clark Kent Email Count](screenshots/12-clark-kent-email-count.png)
+
+### 13. Clark Kent Inbox — `URGENT: Final OpEd...` from Ronnie McLovin[cite: 31]
+![Clark Kent Emails Ronnie OpEd](screenshots/13-clark-kent-emails-ronnie-oped.png)
+
+### 14. Sonia Gose Role — Senior Editor[cite: 32]
+![Sonia Gose Role](screenshots/14-sonia-gose-role.png)
+
+---
+
+## 2. Compromise of Sonia Gose (`UL0M-MACHINE`)
+
+### 15. Phishing Email from `newspaper_jobs[@]gmail[.]com`[cite: 33]
+![Sonia Phishing Email](screenshots/15-sonia-phishing-email.png)
+
+### 16. Outbound Click to `promotionrecruit[.]com` (`10.10.0.3`)[cite: 34]
+![Sonia Outbound Click](screenshots/16-sonia-outbound-click.png)
+
+### 17. Weaponized Document Download (`Valdorian_Times_Editorial_Offer_Letter.docx`)[cite: 36]
+![Sonia Docx Download](screenshots/17-sonia-docx-download.png)
+
+### 18. PowerShell Script Dropped (`hacktivist_manifesto.ps1`)[cite: 37]
+![Sonia PS1 Dropped](screenshots/18-sonia-ps1-dropped.png)
+
+### 19. `ProcessEvents` Hits for `hacktivist_manifesto.ps1` (3)[cite: 28]
+![Sonia PS1 Process Count](screenshots/19-sonia-ps1-process-count.png)
+
+### 20. `plink.exe` Reverse SSH Tunnel to `136.130.190[.]181`[cite: 39]
+![Sonia Plink Reverse Tunnel](screenshots/20-sonia-plink-reverse-tunnel.png)
+
+### 21. Discovery Commands Executed on `UL0M-MACHINE` (5)[cite: 40]
+![Sonia Discovery Commands Count](screenshots/21-sonia-discovery-commands-count.png)
+
+---
+
+## 3. Compromise of Ronnie McLovin (`A37A-DESKTOP`)
+
+### 22. Emails Sent by `valdorias_best_recruiter[@]gmail[.]com` (18)[cite: 41]
+![Recruiter Phishing Email Count](screenshots/22-recruiter-phishing-email-count.png)
+
+### 23. Phishing Email to `ronnie_mclovin[@]valdoriantimes[.]news`[cite: 42]
+![Ronnie Phishing Email](screenshots/23-ronnie-phishing-email.png)
+
+### 24. Outbound Click to `promotionrecruit[.]org` (`10.10.0.19`)[cite: 43]
+![Ronnie Outbound Click](screenshots/24-ronnie-outbound-click.png)
+
+### 25. `WINWORD.EXE` Opening `Editorial_J0b_Openings_2024.docx`[cite: 44]
+![Ronnie Winword Open Docx](screenshots/25-ronnie-winword-open-docx.png)
+
+### 26. Document Download via `firefox.exe` (`Editorial_J0b_Openings_2024.docx`)[cite: 45]
+![Ronnie Docx Download](screenshots/26-ronnie-docx-download.png)
+
+### 27. `.ps1` Scripts Dropped on `A37A-DESKTOP` (2)[cite: 46]
+![Ronnie PS1 Dropped](screenshots/27-ronnie-ps1-dropped.png)
+
+### 28. `plink.exe` Reverse SSH Tunnel to `168.57.191[.]100`[cite: 47]
+![Ronnie Plink Reverse Tunnel](screenshots/28-ronnie-plink-reverse-tunnel.png)
+
+### 29. Discovery Commands Executed on `A37A-DESKTOP` (5)[cite: 38]
+![Ronnie Discovery Commands Count](screenshots/29-ronnie-discovery-commands-count.png)
+
+---
+
+## 4. Story Tampering, Persistence & Data Exfiltration
+
+### 30. Outbound Download of `fakestory.docx` from `hire-recruit[.]org`[cite: 49]
+![Ronnie Fakestory Download URL](screenshots/30-ronnie-fakestory-download-url.png)
+
+### 31. `fakestory.docx` File Creation on `A37A-DESKTOP`[cite: 50]
+![Ronnie Fakestory File Creation](screenshots/31-ronnie-fakestory-file-creation.png)
+
+### 32. `cmd.exe` Moving `fakestory.docx` (`2024-01-31 10:26:20`)[cite: 51]
+![Ronnie Fakestory Move Cmd](screenshots/32-ronnie-fakestory-move-cmd.png)
+
+### 33. Email Sent to Clark Kent (`URGENT: Final OpEd Dra...`, `2024-01-31 11:11:12`)[cite: 52]
+![Ronnie Email Clark Kent OpEd](screenshots/33-ronnie-email-clark-kent-oped.png)
+
+### 34. Persistence Processes Spawned on `2024-01-21` (`svchost.exe`, `powershell.exe`)[cite: 53]
+![Ronnie Jan 21 Persistence Processes](screenshots/34-ronnie-jan21-persistence-processes.png)
+
+### 35. `7z.exe` Archive Staging & `curl -F` Exfiltration[cite: 54]
+![Ronnie 7z Staging Curl Exfil](screenshots/35-ronnie-7z-staging-curl-exfil.png)
+
+---
+
+## Indicators of Compromise (IoCs)
+| Type | Value (Defanged) | Context |
+|---|---|---|
+| IP | `136.130.190[.]181` | `plink.exe` reverse SSH tunnel C2 from `UL0M-MACHINE`[cite: 39] |
+| IP | `168.57.191[.]100` | `plink.exe` reverse SSH tunnel C2 from `A37A-DESKTOP`[cite: 47] |
+| IP | `191.7.248[.]112` | Resolved IP for `jobhire[.]org`[cite: 26] |
+| Domain | `promotionrecruit[.]com` / `promotionrecruit[.]org` | Hosted malicious `.docx` lures[cite: 34, 43] |
+| Domain | `hire-recruit[.]org` | Hosted `fakestory.docx`[cite: 49] |
+| Email | `newspaper_jobs[@]gmail[.]com` | Phishing sender targeting Sonia Gose[cite: 33] |
+| Email | `valdorias_best_recruiter[@]gmail[.]com` | Phishing sender targeting Ronnie McLovin (18 total emails)[cite: 41, 42] |
+| File | `hacktivist_manifesto.ps1` | Dropped in `C:\ProgramData\` on both hosts[cite: 37, 46] |
+| File | `Valdorian_Times_Editorial_Offer_Letter.docx` | Initial lure downloaded on `UL0M-MACHINE`[cite: 36] |
+| File | `Editorial_J0b_Openings_2024.docx` | Initial lure downloaded on `A37A-DESKTOP`[cite: 45] |
+| File | `fakestory.docx` | Disinformation document moved and emailed internally[cite: 50, 51, 52] |
