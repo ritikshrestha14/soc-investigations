@@ -12,3 +12,7 @@ Hands-on SOC investigations, KQL threat-hunting incident reports, and defanged I
 | 04 | VirusTotal Fundamentals | KC7 Cyber (Security Analyst I) | Hash/Domain Triage, YARA Rules, Indicator Pivoting | 2620 pts (43/43) | Completed | [View Notes](./04-kc7-virustotal-fundamentals/README.md) |
 | 05 | A Scandal in Valdoria | KC7 Cyber (Security Analyst I) | KQL, `plink.exe` Tunneling, `.ps1` Persistence, `7z` Staging, `curl` Exfil | 2470 pts (80/80) | Completed | [View Report](./05-kc7-a-scandal-in-valdoria/README.md) |
 | 06 | Jojo's Hospital | KC7 Cyber (Security Analyst I) | KQL, Ransomware Triage, Cobalt Strike C2, `curl -T` Exfil | 610 pts (61/61) | Completed | [View Report](./06-kc7-jojos-hospital/README.md) |
+
+
+## Detection Engineering
+- [**Sigma Rules (`./sigma-rules/`)**](./sigma-rules/README.md) — Vendor-agnostic YAML detections written from the *CloutHaus*, *A Scandal in Valdoria*, and *Jojo's Hospital* investigations.
