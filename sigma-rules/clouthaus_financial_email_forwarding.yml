@@ -1,0 +1,21 @@
+title: Sensitive Financial Document Email Forwarding
+id: 1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c01
+status: test
+description: Detects forwarded emails referencing sensitive financial terms such as bank statements or tax records.
+author: Ritik Shrestha
+date: 2026-12-30
+tags:
+    - attack.exfiltration
+logsource:
+    category: email
+detection:
+    selection_fwd:
+        Subject|contains: 'Forward'
+    selection_sensitive:
+        Subject|contains:
+            - 'bank statement'
+            - 'tax'
+    condition: selection_fwd and selection_sensitive
+falsepositives:
+    - Legitimate accounting or personal finance correspondence
+level: medium
