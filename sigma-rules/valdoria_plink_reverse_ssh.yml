@@ -1,0 +1,22 @@
+title: Plink Reverse SSH Tunnel Execution
+id: 9b2c4e10-7a31-4f82-9d1a-3b5c6e7f8a02
+status: test
+description: Detects plink.exe executing with reverse tunnel and SSH flags, commonly used for remote access tunneling.
+author: Ritik Shrestha
+date: 2026-12-30
+tags:
+    - attack.command_and_control
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith: '\plink.exe'
+    selection_cli:
+        CommandLine|contains|all:
+            - '-R'
+            - '-ssh'
+    condition: selection_img and selection_cli
+falsepositives:
+    - Authorized remote administration by IT staff
+level: high
